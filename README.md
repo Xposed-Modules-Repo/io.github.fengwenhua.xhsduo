@@ -30,12 +30,12 @@
 
 ### 图文详情
 
-横屏左侧看图，右侧阅读正文和评论，可拖动中间的分隔线调整宽度。竖屏从底部操作栏点赞、收藏和查看评论。
+横屏左侧看图，右侧阅读正文和评论，可拖动中间的分隔线调整宽度。竖屏从底部操作栏点赞、收藏和查看评论。外屏横屏截图来自修正后的开发版，右上角显示返回、转发和关注。
 
 | 方向 | 外屏 | 内屏 |
 | --- | --- | --- |
 | 竖屏 | <a href="previews/cover-portrait-note.jpg"><img src="previews/cover-portrait-note.jpg" alt="外屏竖屏图文详情，玻璃操作栏悬浮在底部" width="270"></a> | <a href="previews/inner-portrait-note.jpg"><img src="previews/inner-portrait-note.jpg" alt="内屏竖屏图文详情，图片和正文纵向排列" width="270"></a> |
-| 横屏 | <a href="previews/cover-landscape-note.jpg"><img src="previews/cover-landscape-note.jpg" alt="外屏横屏图文详情，左侧图片与右侧正文并排" width="370"></a> | <a href="previews/inner-landscape-note.jpg"><img src="previews/inner-landscape-note.jpg" alt="内屏横屏图文详情，左侧图片和右侧评论同时显示" width="370"></a> |
+| 横屏 | <a href="previews/cover-landscape-note.jpg"><img src="previews/cover-landscape-note.jpg" alt="外屏横屏图文详情，右上角显示返回、转发和关注" width="370"></a> | <a href="previews/inner-landscape-note.jpg"><img src="previews/inner-landscape-note.jpg" alt="内屏横屏图文详情，左侧图片和右侧评论同时显示" width="370"></a> |
 
 ### 视频播放
 
