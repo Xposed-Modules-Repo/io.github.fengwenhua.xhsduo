@@ -5,8 +5,14 @@
 ## 安装
 
 - **仅适用于小米 18 Fold**。已在 Android 版小红书 9.56.0 上验证。
-- 下载 APK，安装后在 LSPosed API 102 管理器启用模块，并勾选小红书作用域。[下载最新版本](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xhsduo/releases/latest)
+- 下载 APK，安装后在 LSPosed API 102 管理器启用模块。[下载最新版本](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xhsduo/releases/latest)
 - 首次可离线试用 30 分钟。反馈问题或获取激活码可在「激活 → 赞助支持」联系作者。
+
+## LSPosed 作用域
+
+- **小红书（`com.xingin.xhs`，必选）**。模块在小红书内适配折叠屏布局、玻璃导航和图文、视频操作栏。勾选后重新打开小红书。
+- **系统界面（`com.android.systemui`，建议勾选）**。HyperOS 的状态栏、通知和控制中心由系统界面独立绘制。勾选后可以减少自定义时间和圆环启用时，原生时钟、信号、电量在小红书上方转场闪现。仅在适配已开启、小红书位于前台且屏幕解锁时隐藏相关图标。展开后的系统面板和顶部多任务三点可照常使用，离开小红书时恢复系统图标。
+- 修改「系统界面」作用域后需要重新加载 SystemUI，重启手机即可生效。只勾选小红书仍可使用界面适配，部分系统面板转场可能闪过原生图标。
 
 ## 效果预览
 
