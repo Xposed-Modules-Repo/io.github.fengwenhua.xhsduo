@@ -11,12 +11,12 @@
 ## LSPosed 作用域
 
 - **小红书（`com.xingin.xhs`，必选）**。模块在小红书内适配折叠屏布局、玻璃导航和图文、视频操作栏。勾选后重新打开小红书。
-- **系统界面（`com.android.systemui`，建议勾选）**。HyperOS 的状态栏、通知和控制中心由系统界面独立绘制。勾选后可以减少自定义时间和圆环启用时，原生时钟、信号、电量在小红书上方转场闪现。仅在适配已开启、小红书位于前台且屏幕解锁时隐藏相关图标。展开后的系统面板和顶部多任务三点可照常使用，离开小红书时恢复系统图标。
+- **系统界面（`com.android.systemui`，建议勾选）**。HyperOS 的状态栏、通知和控制中心由系统界面独立绘制。勾选后可以减少自定义时间和圆环启用时，原生时钟、信号、电量在小红书上方转场闪现。仅在适配已开启、小红书位于前台且屏幕解锁时隐藏相关图标。展开后的系统面板可照常使用。内屏默认隐藏顶部多任务三点，点按顶部中央仍可打开菜单。离开小红书时恢复系统图标。
 - 修改「系统界面」作用域后需要重新加载 SystemUI，重启手机即可生效。只勾选小红书仍可使用界面适配，部分系统面板转场可能闪过原生图标。
 
 ## 效果预览
 
-以下截图来自运行 XHS Duo 0.1.38 的小米 18 Fold。点击截图可查看大图。
+以下截图来自运行 XHS Duo 0.1.42 的小米 18 Fold。点击截图可查看大图。
 
 ### 首页与玻璃导航
 
@@ -36,18 +36,18 @@
 
 ### 图文详情
 
-横屏左侧看图，右侧阅读正文和评论，可拖动中间的分隔线调整宽度。竖屏从底部操作栏点赞、收藏和查看评论。外屏横屏截图来自修正后的开发版，右上角显示返回、转发和关注。
+横屏左侧看图，右侧阅读正文和评论，可拖动中间的分隔线调整宽度。竖屏从底部操作栏点赞、收藏和查看评论。外屏横屏右上角显示返回和转发。
 
 | 方向 | 外屏 | 内屏 |
 | --- | --- | --- |
 | 竖屏 | <a href="previews/cover-portrait-note.jpg"><img src="previews/cover-portrait-note.jpg" alt="外屏竖屏图文详情，玻璃操作栏悬浮在底部" width="270"></a> | <a href="previews/inner-portrait-note.jpg"><img src="previews/inner-portrait-note.jpg" alt="内屏竖屏图文详情，图片和正文纵向排列" width="270"></a> |
-| 横屏 | <a href="previews/cover-landscape-note.jpg"><img src="previews/cover-landscape-note.jpg" alt="外屏横屏图文详情，右上角显示返回、转发和关注" width="370"></a> | <a href="previews/inner-landscape-note.jpg"><img src="previews/inner-landscape-note.jpg" alt="内屏横屏图文详情，左侧图片和右侧评论同时显示" width="370"></a> |
+| 横屏 | <a href="previews/cover-landscape-note.jpg"><img src="previews/cover-landscape-note.jpg" alt="外屏横屏图文详情，右上角显示返回和转发" width="370"></a> | <a href="previews/inner-landscape-note.jpg"><img src="previews/inner-landscape-note.jpg" alt="内屏横屏图文详情，左侧图片和右侧正文及互动按钮" width="370"></a> |
 
 ### 视频播放
 
-横竖屏的视频操作都集中在右侧。外屏横屏播放时，右上角留给返回、转发和搜索。
+横竖屏的视频操作都集中在右侧。外屏横屏播放时，返回和搜索在右上角，转发与点赞、收藏和评论排在右侧。
 
 | 方向 | 外屏 | 内屏 |
 | --- | --- | --- |
 | 竖屏 | <a href="previews/cover-portrait-video.jpg"><img src="previews/cover-portrait-video.jpg" alt="外屏竖屏视频与右侧操作栏" width="270"></a> | <a href="previews/inner-portrait-video.jpg"><img src="previews/inner-portrait-video.jpg" alt="内屏竖屏视频与右侧操作栏" width="270"></a> |
-| 横屏 | <a href="previews/cover-landscape-video.jpg"><img src="previews/cover-landscape-video.jpg" alt="外屏横屏播放竖版视频，右上角显示返回、转发和搜索" width="370"></a> | <a href="previews/inner-landscape-video.jpg"><img src="previews/inner-landscape-video.jpg" alt="内屏横屏播放竖版视频，右侧显示状态圆环及操作图标" width="370"></a> |
+| 横屏 | <a href="previews/cover-landscape-video.jpg"><img src="previews/cover-landscape-video.jpg" alt="外屏横屏视频，右上角显示返回和搜索，右侧展示互动操作" width="370"></a> | <a href="previews/inner-landscape-video.jpg"><img src="previews/inner-landscape-video.jpg" alt="内屏横屏视频，右侧显示状态圆环及操作图标" width="370"></a> |
