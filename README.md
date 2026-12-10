@@ -1,13 +1,20 @@
 # XHS Duo
 
+> [!IMPORTANT]
+> **XHS Duo 暂停公开下载**
+>
+> 受破解影响，授权机制更新前，请扫码添加作者微信 **江南小虫虫**，备注 **「小红书」**。赞助 **29.9 元** 后，作者会通过微信发送签名 APK。
+>
+> <a href="previews/support-wechat.png"><img src="previews/support-wechat.png" alt="江南小虫虫的微信赞助二维码" width="240"></a>
+
 小米 18 Fold 的小红书界面适配模块。支持内外屏横竖布局、悬浮玻璃导航、图文与视频操作栏。
 
 ## 安装
 
 - **仅适用于小米 18 Fold**。已在 Android 版小红书 9.56.0 上验证。
-- 下载 APK，安装后在 LSPosed API 102 管理器启用模块。[下载最新版本](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xhsduo/releases/latest)
+- 按上方公告获取 APK，安装后在 LSPosed API 102 管理器启用模块。
 - 每个版本首次打开独立应用时会显示软件使用声明，阅读五秒后可确认关闭。
-- 首次可离线试用 30 分钟。在「激活 → 赞助支持」扫码添加作者微信，添加时备注「小红书」。赞助金额为 29.9 元，私聊发送设备码可获取激活码，也可反馈使用问题。
+- 首次可离线试用 30 分钟。需要激活时，请私聊发送设备码以获取激活码。也可通过上方微信反馈使用问题。
 
 ## LSPosed 作用域
 
