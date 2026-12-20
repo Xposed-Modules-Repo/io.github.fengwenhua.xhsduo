@@ -35,7 +35,7 @@ XHS Duo 仍在维护。安装包获取方式见上方公告。
 
 ## 效果预览
 
-以下截图来自运行 XHS Duo 0.1.47 的小米 18 Fold。点击截图可查看大图。
+以下截图来自运行 XHS Duo 0.1.47 的小米 18 Fold，均已添加对应姿态的设备外框。点击截图可查看大图。
 
 ### 首页与玻璃导航
 
@@ -43,13 +43,13 @@ XHS Duo 仍在维护。安装包获取方式见上方公告。
 
 | 方向 | 外屏 | 内屏 |
 | --- | --- | --- |
-| 竖屏 | <a href="previews/cover-portrait-home.jpg"><img src="previews/cover-portrait-home.jpg" alt="外屏竖屏首页与底部玻璃导航" width="270"></a> | <a href="previews/inner-portrait-home.jpg"><img src="previews/inner-portrait-home.jpg" alt="内屏竖屏首页与底部玻璃导航" width="270"></a> |
-| 横屏 | <a href="previews/cover-landscape-home.jpg"><img src="previews/cover-landscape-home.jpg" alt="外屏横屏首页与右侧玻璃导航" width="370"></a> | <a href="previews/inner-landscape-home.jpg"><img src="previews/inner-landscape-home.jpg" alt="内屏横屏首页与右侧玻璃导航" width="370"></a> |
+| 竖屏 | <a href="previews/cover-portrait-home-framed.webp"><img src="previews/cover-portrait-home-framed.webp" alt="外屏竖屏首页与底部玻璃导航" width="270"></a> | <a href="previews/inner-portrait-home-framed.webp"><img src="previews/inner-portrait-home-framed.webp" alt="内屏竖屏首页与底部玻璃导航" width="270"></a> |
+| 横屏 | <a href="previews/cover-landscape-home-framed.webp"><img src="previews/cover-landscape-home-framed.webp" alt="外屏横屏首页与右侧玻璃导航" width="370"></a> | <a href="previews/inner-landscape-home-framed.webp"><img src="previews/inner-landscape-home-framed.webp" alt="内屏横屏首页与右侧玻璃导航" width="370"></a> |
 
 <details>
 <summary>查看内屏横屏拖动导航的瞬间</summary>
 
-<a href="previews/inner-landscape-home-drag.jpg"><img src="previews/inner-landscape-home-drag.jpg" alt="拖动时，右侧导航及玻璃选中区域放大" width="740"></a>
+<a href="previews/inner-landscape-home-drag-framed.webp"><img src="previews/inner-landscape-home-drag-framed.webp" alt="拖动时，右侧导航及玻璃选中区域放大" width="740"></a>
 
 </details>
 
@@ -59,8 +59,8 @@ XHS Duo 仍在维护。安装包获取方式见上方公告。
 
 | 方向 | 外屏 | 内屏 |
 | --- | --- | --- |
-| 竖屏 | <a href="previews/cover-portrait-note.jpg"><img src="previews/cover-portrait-note.jpg" alt="外屏竖屏图文详情，玻璃操作栏悬浮在底部" width="270"></a> | <a href="previews/inner-portrait-note.jpg"><img src="previews/inner-portrait-note.jpg" alt="内屏竖屏图文详情，图片和正文纵向排列" width="270"></a> |
-| 横屏 | <a href="previews/cover-landscape-note.jpg"><img src="previews/cover-landscape-note.jpg" alt="外屏横屏图文详情，右上角显示返回和转发" width="370"></a> | <a href="previews/inner-landscape-note.jpg"><img src="previews/inner-landscape-note.jpg" alt="内屏横屏图文详情，左侧图片和右侧正文及互动按钮" width="370"></a> |
+| 竖屏 | <a href="previews/cover-portrait-note-framed.webp"><img src="previews/cover-portrait-note-framed.webp" alt="外屏竖屏图文详情，玻璃操作栏悬浮在底部" width="270"></a> | <a href="previews/inner-portrait-note-framed.webp"><img src="previews/inner-portrait-note-framed.webp" alt="内屏竖屏图文详情，图片和正文纵向排列" width="270"></a> |
+| 横屏 | <a href="previews/cover-landscape-note-framed.webp"><img src="previews/cover-landscape-note-framed.webp" alt="外屏横屏图文详情，右上角显示返回和转发" width="370"></a> | <a href="previews/inner-landscape-note-framed.webp"><img src="previews/inner-landscape-note-framed.webp" alt="内屏横屏图文详情，左侧图片和右侧正文及互动按钮" width="370"></a> |
 
 ### 视频播放
 
@@ -68,5 +68,5 @@ XHS Duo 仍在维护。安装包获取方式见上方公告。
 
 | 方向 | 外屏 | 内屏 |
 | --- | --- | --- |
-| 竖屏 | <a href="previews/cover-portrait-video.jpg"><img src="previews/cover-portrait-video.jpg" alt="外屏竖屏视频与右侧操作栏" width="270"></a> | <a href="previews/inner-portrait-video.jpg"><img src="previews/inner-portrait-video.jpg" alt="内屏竖屏视频与右侧操作栏" width="270"></a> |
-| 横屏 | <a href="previews/cover-landscape-video.jpg"><img src="previews/cover-landscape-video.jpg" alt="外屏横屏视频，右上角显示返回和搜索，右侧展示互动操作" width="370"></a> | <a href="previews/inner-landscape-video.jpg"><img src="previews/inner-landscape-video.jpg" alt="内屏横屏视频，右侧显示状态圆环及操作图标" width="370"></a> |
+| 竖屏 | <a href="previews/cover-portrait-video-framed.webp"><img src="previews/cover-portrait-video-framed.webp" alt="外屏竖屏视频与右侧操作栏" width="270"></a> | <a href="previews/inner-portrait-video-framed.webp"><img src="previews/inner-portrait-video-framed.webp" alt="内屏竖屏视频与右侧操作栏" width="270"></a> |
+| 横屏 | <a href="previews/cover-landscape-video-framed.webp"><img src="previews/cover-landscape-video-framed.webp" alt="外屏横屏视频，右上角显示返回和搜索，右侧展示互动操作" width="370"></a> | <a href="previews/inner-landscape-video-framed.webp"><img src="previews/inner-landscape-video-framed.webp" alt="内屏横屏视频，右侧显示状态圆环及操作图标" width="370"></a> |
