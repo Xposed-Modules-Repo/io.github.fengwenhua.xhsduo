@@ -38,12 +38,12 @@
 
 ## 版本发布说明
 
-**最新更新 · 0.1.119 · 2026-12-23（北京时间）**
+**最新更新 · 0.1.120 · 2026-12-23（北京时间）**
 
-- 改善首页首次点按导航的响应，透镜立即滑行，到位后打开目标原生标签。
-- 保留已访问标签的平滑切换与直接跟手拖选，改善快速连续点击时的实际选中和反馈。
+- 补全「关于 → 本作者的其他 Duo 模块」，可查看小红书、酷安、微博、虎扑和小黑盒的介绍并打开各自公开仓库。
+- 当前产品单独标记，避免重复条目。
 
-[下载 0.1.119 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xhsduo/releases/tag/120-0.1.119)
+[下载 0.1.120 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.xhsduo/releases/tag/121-0.1.120)
 
 [查看全部版本的更新时间与更新内容](CHANGELOG.md)
 
